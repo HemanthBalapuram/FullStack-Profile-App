@@ -1,4 +1,8 @@
 # Full-Stack Profile Management Application
+## Application Preview
+
+<img width="957" height="509" alt="Screenshot 2026-12-13 162353" src="https://github.com/user-attachments/assets/22f014de-3113-4fd2-8d60-e4ff2167654c" />
+
 
 A decoupled full-stack CRUD web application built with *Angular 18, **Python (Django), and **MySQL* to create, search, update, and delete user profile records in real time.
 
